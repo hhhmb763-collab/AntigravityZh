@@ -90,14 +90,14 @@ jobs:
           {
             printf '## Antigravity 汉化 v%s（arm64-v8a）\n\n' "$VERSION_NAME"
             cat <<'EOF'
-- 目标应用：Antigravity 2026.12.18.1048586977
-- 作用域：com.google.android.apps.antigravity
-- 内置 1950 条字符串译文与 20 组复数译文
-- 运行时替换字符串资源，不修改目标 APK
-- Release APK 使用固定发布密钥签名
+          - 目标应用：Antigravity 2026.12.18.1048586977
+          - 作用域：com.google.android.apps.antigravity
+          - 内置 1950 条字符串译文与 20 组复数译文
+          - 运行时替换字符串资源，不修改目标 APK
+          - Release APK 使用固定发布密钥签名
 
-安装后在 LSPosed 中启用模块、勾选 Antigravity 作用域，然后强行停止并重新打开 Antigravity。
-EOF
+          安装后在 LSPosed 中启用模块、勾选 Antigravity 作用域，然后强行停止并重新打开 Antigravity。
+          EOF
           } > "$NOTES"
           gh release create "$RELEASE_TAG" \
             "dist/$APK_NAME" \
