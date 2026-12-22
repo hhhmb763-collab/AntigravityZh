@@ -1,0 +1,5 @@
+-dontwarn io.github.libxposed.**
+-keep class com.ggmanovo.antigravityzh.XposedEntry { *; }
+-keep class com.ggmanovo.antigravityzh.ZhStrings { *; }
+-keep class com.ggmanovo.antigravityzh.ZhPlurals { *; }
+-keep class com.ggmanovo.antigravityzh.ZhArrays { *; }

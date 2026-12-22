@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_name">Antigravity 汉化</string>
+    <string name="module_description">为 Antigravity 提供简体中文界面。需要 LSPosed，不修改原应用。</string>
+
+    <string name="ui_toolbar_title">Antigravity 汉化</string>
+    <string name="ui_toolbar_subtitle">简体中文</string>
+    <string name="ui_hero_title">Antigravity 简体中文</string>
+    <string name="ui_hero_desc">运行时资源汉化 · 不修改 APK · 纯 Java 实现</string>
+    <string name="ui_badge_strings">%1$d 条译文</string>
+    <string name="ui_badge_plurals">%1$d 组复数</string>
+    <string name="ui_badge_arch">arm64-v8a</string>
+
+    <string name="ui_how_title">工作原理</string>
+    <string name="ui_how_desc">在目标应用读取字符串资源时返回内置中文译文，自动跟随系统深浅色与 Material 3 界面，不改动原应用文件。</string>
+
+    <string name="ui_target_title">目标应用</string>
+    <string name="ui_target_package_label">软件包</string>
+    <string name="ui_target_version_label">适配版本</string>
+    <string name="ui_target_arch_label">运行架构</string>
+    <string name="ui_target_arch_value">arm64-v8a</string>
+
+    <string name="ui_steps_title">启用步骤</string>
+    <string name="ui_step1_title">安装并启用模块</string>
+    <string name="ui_step1_desc">安装 APK 后，在 LSPosed 管理器中启用“Antigravity 汉化”。</string>
+    <string name="ui_step2_title">勾选作用域</string>
+    <string name="ui_step2_desc">在模块作用域中勾选 Antigravity（com.google.android.apps.antigravity）。</string>
+    <string name="ui_step3_title">重启目标应用</string>
+    <string name="ui_step3_desc">强行停止 Antigravity 后重新打开，即可看到中文界面。</string>
+
+    <string name="ui_scope_title">翻译范围</string>
+    <string name="ui_scope_1">智能体对话</string>
+    <string name="ui_scope_2">远程控制</string>
+    <string name="ui_scope_3">云端环境</string>
+    <string name="ui_scope_4">插件与技能</string>
+    <string name="ui_scope_5">设置与权限</string>
+    <string name="ui_scope_6">产物预览</string>
+    <string name="ui_scope_7">错误提示</string>
+    <string name="ui_scope_8">通知与快捷方式</string>
+
+    <string name="ui_links_title">项目与帮助</string>
+    <string name="ui_github_button">打开 GitHub 仓库</string>
+    <string name="ui_copy_button">复制启用步骤</string>
+    <string name="ui_copied_toast">启用步骤已复制</string>
+    <string name="ui_open_failed">无法打开链接</string>
+    <string name="ui_footer">基于 LSPosed libxposed API 102 · 版本 %1$s</string>
+    <string name="ui_footer_note">如果系统语言不是中文，本模块仍会显示中文译文。</string>
+    <string name="ui_copy_steps_label">Antigravity 汉化启用步骤</string>
+    <string name="ui_copy_steps">Antigravity 汉化启用步骤：\n1. 安装 APK 后，在 LSPosed 管理器中启用“Antigravity 汉化”。\n2. 在模块作用域中勾选 Antigravity（com.google.android.apps.antigravity）。\n3. 强行停止 Antigravity 后重新打开，即可看到中文界面。</string>
+</resources>
